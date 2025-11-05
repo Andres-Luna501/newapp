@@ -1,0 +1,22 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.idea/
+*.iml
+*.log
+
+# Android
+/local.properties
+/.gradle/
+*/build/
+
+# iOS
+Pods/
+DerivedData/
+
+# Otros
+*.DS_Store
+AppData/
+
